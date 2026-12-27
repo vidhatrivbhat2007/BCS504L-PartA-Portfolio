@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Vidhathri V Bhat</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.42rem 0.95rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-intro">
+      <h1>Projects</h1>
+      <p>Selected academic builds in web development, logic, and documentation.</p>
+    </div>
+
+    <section class="section-block" aria-label="Project Showcase">
+      <div class="filter-row" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="web">Full-Stack Web</button>
+        <button type="button" class="filter-btn" data-filter="ai">Logic &amp; AI</button>
+        <button type="button" class="filter-btn" data-filter="research">Research</button>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-category="web">
+          <h3>CreatorTrust</h3>
+          <p>
+            Micro-influencer and creator sponsorship platform built with HTML5, CSS3, JavaScript,
+            Core PHP 8, and MySQL (PDO) with RBAC, staged escrow ledger, and automated test suite.
+          </p>
+          <ul class="pill-list">
+            <li>PHP 8</li>
+            <li>MySQL PDO</li>
+            
+          </ul>
+        </article>
+
+        <article class="card" data-category="ai">
+          <h3>AI SudoAgent</h3>
+          <p>
+            4×4 Sudoku solver using Propositional Logic, CNF encoding, and DPLL inference with
+            verified test cases (TC-1 through TC-8).
+          </p>
+          <ul class="pill-list">
+            <li>Propositional Logic</li>
+            <li>CNF &amp; DPLL</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="research">
+          <h3>Heritage Handloom Weaving</h3>
+          <p>
+            Documentation and research showcase covering traditional handloom weaving heritage,
+            craftsmanship, and cultural context.
+          </p>
+          <ul class="pill-list">
+            <li>Documentation</li>
+            <li>Cultural Study</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

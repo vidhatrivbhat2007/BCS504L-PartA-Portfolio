@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Vidhathri V Bhat</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Clean Office / Corporate Resume Layout */
+    .office-resume {
+      max-width: 820px;
+      margin: 2rem auto;
+      background: #ffffff;
+      color: #1f1f1f;
+      padding: 2.6rem 3rem;
+      border: 1px solid #d4d4d4;
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+      font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    .office-header {
+      text-align: center;
+      border-bottom: 2px solid #222;
+      padding-bottom: 1rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .office-header h1 {
+      font-size: 1.9rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #111;
+      margin-bottom: 0.35rem;
+    }
+
+    .office-contact {
+      font-size: 0.92rem;
+      color: #444;
+    }
+
+    .office-section {
+      margin-bottom: 1.3rem;
+    }
+
+    .office-section h2 {
+      font-size: 0.98rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #111;
+      border-bottom: 1px solid #bbb;
+      padding-bottom: 0.25rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .office-item {
+      margin-bottom: 0.7rem;
+    }
+
+    .office-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .office-row strong {
+      font-size: 0.98rem;
+      color: #111;
+    }
+
+    .office-date {
+      font-size: 0.88rem;
+      color: #555;
+      font-style: italic;
+    }
+
+    .office-sub {
+      font-size: 0.9rem;
+      color: #444;
+      margin-bottom: 0.25rem;
+    }
+
+    .office-list {
+      padding-left: 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    .office-list li {
+      margin-bottom: 0.28rem;
+    }
+
+    .office-actions {
+      max-width: 820px;
+      margin: 1.25rem auto 0;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    @media (max-width: 640px) {
+      .office-resume {
+        padding: 1.5rem 1.25rem;
+        margin: 1rem;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .office-actions,
+      .site-footer {
+        display: none;
+      }
+      .office-resume {
+        margin: 0;
+        padding: 0.5in;
+        border: none;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-intro" style="padding: 1.8rem 1.25rem 0;">
+      <h1>Resume</h1>
+      <p>Academic background, technical skills, internship, and project experience.</p>
+    </div>
+    <div class="office-actions">
+      <button id="printResumeBtn" class="btn btn-burgundy" type="button">Print / Save as PDF</button>
+    </div>
+
+    <article class="office-resume">
+      <header class="office-header">
+        <h1>Vidhathri V Bhat</h1>
+        <p class="office-contact">
+          USN: 4PM24CS178 &nbsp;|&nbsp; Shivamogga, Karnataka, India &nbsp;|&nbsp;
+          <a href="contact.html" style="color: #222; text-decoration: none;">Contact Form</a>
+        </p>
+      </header>
+
+      <section class="office-section">
+        <h2>Career Objective</h2>
+        <p style="font-size: 0.93rem;">
+          Dedicated 5th-semester Computer Science and Engineering student seeking opportunities to apply
+          full-stack web development, Python programming, and structured problem-solving skills to build
+          reliable, user-focused software solutions.
+        </p>
+      </section>
+
+      <section class="office-section">
+        <h2>Education</h2>
+        <div class="office-item">
+          <div class="office-row">
+            <strong>Bachelor of Engineering (B.E.) in Computer Science &amp; Engineering</strong>
+            <span class="office-date">2024 – 2028 (Pursuing 5th Sem)</span>
+          </div>
+          <p class="office-sub">PES Institute of Technology and Management, Shivamogga (Affiliated to VTU, Belagavi)</p>
+        </div>
+      </section>
+
+      <section class="office-section">
+        <h2>Technical Skills</h2>
+        <ul class="office-list">
+          <li><strong>Web Technologies:</strong> HTML5, CSS3, JavaScript, jQuery, Core PHP 8</li>
+          <li><strong>Database &amp; Programming:</strong> MySQL (PDO), Python (Basics, Fundamentals, OOP)</li>
+          <li><strong>Developer Tools:</strong> Visual Studio Code, GitHub, Jira Software, LibreOffice, MS Word</li>
+        </ul>
+      </section>
+
+      <section class="office-section">
+        <h2>Experience &amp; Training</h2>
+        <div class="office-item">
+          <div class="office-row">
+            <strong>Virtual Intern — Codomax Digital Solutions</strong>
+            <span class="office-date">August 2026</span>
+          </div>
+          <ul class="office-list">
+            <li>Completed structured virtual internship tasks focused on web workflows and documentation.</li>
+          </ul>
+        </div>
+        <div class="office-item">
+          <div class="office-row">
+            <strong>Infosys Springboard — Pragati: Path to Future (Cohorts 4 &amp; 5)</strong>
+            <span class="office-date">2024 – 2026</span>
+          </div>
+          <ul class="office-list">
+            <li>Participated in guided skilling cohorts and completed Python programming certifications.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="office-section">
+        <h2>Academic Projects</h2>
+        <div class="office-item">
+          <div class="office-row">
+            <strong>CreatorTrust — Micro-Influencer Sponsorship Platform</strong>
+            <span class="office-date">PHP 8, MySQL PDO, HTML/CSS/JS</span>
+          </div>
+          <ul class="office-list">
+            <li>Built role-based platform with staged escrow ledger (10%/40%/50%), row-level locking, and automated tests.</li>
+          </ul>
+        </div>
+        <div class="office-item">
+          <div class="office-row">
+            <strong>AI SudoAgent — 4×4 Sudoku Solver</strong>
+            <span class="office-date">Propositional Logic, DPLL</span>
+          </div>
+          <ul class="office-list">
+            <li>Implemented CNF encoding and DPLL inference validated against structured test cases (TC-1 to TC-8).</li>
+          </ul>
+        </div>
+        <div class="office-item">
+          <div class="office-row">
+            <strong>Heritage Handloom Weaving</strong>
+            <span class="office-date">Documentation Project</span>
+          </div>
+          <ul class="office-list">
+            <li>Compiled digital documentation highlighting traditional weaving craft and heritage.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="office-section">
+        <h2>Certifications &amp; Activities</h2>
+        <ul class="office-list">
+          <li><strong>Cyber Cadet Certification</strong> — ISEA Platform (90% score)</li>
+          <li><strong>Internet of Things (IoT)</strong> — Course Completion Certificate</li>
+          <li><strong>DigitISE-2K25 Hackathon</strong> — Participant (October 2025)</li>
+        </ul>
+      </section>
+
+      <section class="office-section" style="margin-bottom: 0;">
+        <h2>Interests</h2>
+        <p style="font-size: 0.92rem;">Reading, minimalist UI design, and web development.</p>
+      </section>
+    </article>
+  </main>
+
+  
+
+  <script src="js/main.js"></script>
+</body>
+</html>
